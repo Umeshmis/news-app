@@ -1,0 +1,54 @@
+:root{
+  --max-width: 1100px;
+  --accent: #c92a2a;
+  --muted: #666;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; color:#111}
+.container{max-width:var(--max-width);margin:0 auto;padding:16px}
+.site-header{background:#fff;border-bottom:1px solid #eee}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.logo{font-weight:700;color:var(--accent);text-decoration:none}
+.nav a{margin-left:14px;color:#333;text-decoration:none}
+.main-content{padding:20px 16px}
+.home-grid{display:flex;gap:24px}
+.main-col{flex:1}
+.sidebar{width:320px}
+
+.hero-article{margin-bottom:24px}
+.hero-image{position:relative;height:420px;background:#ddd}
+.hero-body{padding:12px}
+.hero-body h1{margin:0;font-size:28px}
+.excerpt{color:var(--muted)}
+
+.top-stories h2{margin-top:8px}
+.cards-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:12px}
+.article-card{border:1px solid #eee;padding:8px;background:#fff}
+.thumb{width:100%;height:140px;position:relative;background:#f5f5f5}
+.thumb-fallback,.image-fallback{display:flex;align-items:center;justify-content:center;height:100%;color:#777}
+.card-body h3{margin:8px 0 6px 0;font-size:16px}
+.meta{font-size:13px;color:var(--muted)}
+.card-link{text-decoration:none;color:inherit;display:flex;gap:12px}
+.card-body{flex:1}
+
+.trending, .newsletter{border:1px solid #eee;padding:12px;margin-bottom:16px;background:#fff}
+.trending ul{list-style:none;padding:0;margin:0}
+.trending li{padding:6px 0;border-bottom:1px dashed #f0f0f0}
+.trending a{color:#111;text-decoration:none}
+.newsletter form{display:flex;flex-direction:column;gap:8px}
+.newsletter input{padding:8px;border:1px solid #ddd}
+.newsletter button{background:var(--accent);color:#fff;border:none;padding:8px}
+
+.article-detail{padding:12px}
+.article-image{height:420px;background:#eee;margin:12px 0;position:relative}
+.article-content{line-height:1.7}
+
+.site-footer{border-top:1px solid #eee;padding:18px 0;margin-top:30px;background:#fafafa}
+
+/* Responsive */
+@media (max-width: 900px){
+  .home-grid{flex-direction:column}
+  .sidebar{width:100%}
+  .cards-grid{grid-template-columns:1fr}
+  .hero-image{height:260px}
+}
